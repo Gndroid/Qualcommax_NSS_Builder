@@ -25,10 +25,13 @@ jobs:
       # only when they share a profile.
       devices: '["xiaomi_ax3600"]'
       # nss-firmware, and the luci fork carrying luci-app-qca-ppe-qos (openwrt/luci PR 8965),
-      # which prepare-build.sh swaps in for the default luci feed.
+      # which prepare-build.sh swaps in for the default luci feed. nikki (mihomo) is compiled
+      # here so its kmods match the ppe-nss kernel - the official feed's prebuilt kmods
+      # cannot be used on this firmware.
       feeds: |
         src-git nss https://github.com/JuliusBairaktaris/nss-packages.git;ppe-nss
         src-git luci https://github.com/JuliusBairaktaris/luci.git;luci-app-ppe-qos
+        src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main
       notes: |
         Pick the `...-<your device>-squashfs-sysupgrade.bin` asset and flash
         it over an existing OpenWrt install. These are sysupgrade images only -
