@@ -37,7 +37,7 @@ config wifi-device 'radio1'
 	option band '2g'
 	option channel '1'
 	option htmode 'HE40'
-	option country 'DE'
+	option country 'CN'
 
 config wifi-iface 'default_radio1'
 	option device 'radio1'
