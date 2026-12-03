@@ -1,0 +1,40 @@
+{
+ "latest": "ppe-nss-20261203T112202Z-47095192710",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261203T112202Z-47095192710",
+   "time": 1796301534,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261202T052501Z-46816919068",
+   "time": 1796203100,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261203T112202Z-47095192710",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261203T112202Z-47095192710",
+     "time": 1796301534,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261202T052501Z-46816919068",
+     "time": 1796203100,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    }
+   ]
+  }
+ }
+}
